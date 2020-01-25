@@ -1,1 +1,2 @@
-Welcome to the LaLegaMod wiki!
+> ### La Lega Mod 
+> Author: t_r_a_t
