@@ -1,4 +1,5 @@
+### Home
+
 ### Features
 * [Launcher Blocks](https://github.com/IdentityError/LaLegaMod/wiki/Launcher-Blocks)
-[[Sushi|Sushi]]
 * [Sushi](https://github.com/IdentityError/LaLegaMod/wiki/Sushi)
