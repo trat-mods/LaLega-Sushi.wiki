@@ -1,4 +1,4 @@
 ### Launcher Blocks
-[[https://github.com/IdentityError/LaLegaMod/tree/master/wiki/recipes/lb.png]]
+![Launcher Block](https://github.com/IdentityError/LaLegaMod/raw/master/wiki/recipes/launcher_block.png)
 
 ### Sushi
