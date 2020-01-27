@@ -6,3 +6,6 @@ The Thread Cutter can cut raw meat and transform it into fillets. It behaves sim
 The Blast Chiller is used to blast chill raw meat fillets in order to make them edible preventing the risk of poisoning
 
 ### Food
+* *Rice*
+* *Sashimi*
+* *Salmon Fillet*
