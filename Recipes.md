@@ -24,3 +24,7 @@
 **Nigiri Sake**
 
 ![Nigiri Sake](https://github.com/IdentityError/LaLegaMod/raw/master/wiki/recipes/nigiri_sake.png)
+***
+**Hosomaki Sake**
+
+![Nigiri Sake](https://github.com/IdentityError/LaLegaMod/raw/master/wiki/recipes/hosomaki_sake.png)
