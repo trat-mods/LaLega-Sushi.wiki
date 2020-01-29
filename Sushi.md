@@ -9,3 +9,7 @@ The Blast Chiller is used to blast chill raw meat fillets in order to make them 
 * *Rice*
 * *Sashimi*
 * *Salmon Fillet*
+
+### Sushi
+* *Nigiri Sake*
+* *Hosomaki Sake*
