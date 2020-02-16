@@ -32,34 +32,34 @@ Amount: **1**
 ***
 ## Food
 * Rice  
-*Saturation:* **0.75**   
+*Saturation:* **0.9**   
 *Hunger:* **2**    
 *Snack:* **no**   
 
 * Sashimi Sake  
-*Saturation:* **0.55**    
+*Saturation:* **0.65**    
 *Hunger:* **2**   
 *Snack:* **yes**   
 *Effect:* **Hunger**  
-*Effect duration:* **160 ticks / 8 seconds**   
-*Effect chance:* **20%**   
+*Effect duration:* **600 ticks / 30 seconds**   
+*Effect chance:* **15%**   
    
 * Salmon Fillet     
-*Saturation:* **0.7**    
+*Saturation:* **0.75**    
 *Hunger:* **2**   
 *Snack:* **no**   
 *Effect:* **Poison**  
-*Effect duration:* **300 ticks / 15 seconds**   
-*Effect chance:* **22.5%**   
+*Effect duration:* **240 ticks / 12 seconds**   
+*Effect chance:* **30%**   
 
 ## Sushi
 * Nigiri Sake   
-*Saturation:* **0.9**    
+*Saturation:* **1.2**    
 *Hunger:* **5**   
 *Snack:* **no**   
 
 * *Hosomaki Sake*   
-*Saturation:* **0.75**    
+*Saturation:* **1**    
 *Hunger:* **4**  
 *Snack:* **yes**
 ***
