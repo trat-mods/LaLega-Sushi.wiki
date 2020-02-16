@@ -37,7 +37,7 @@ Amount: **1**
 *Snack:* **no**   
 
 * Sashimi Sake  
-*Saturation:* **0.65**    
+*Saturation:* **0.7**    
 *Hunger:* **2**   
 *Snack:* **yes**   
 *Effect:* **Hunger**  
