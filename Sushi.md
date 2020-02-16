@@ -4,7 +4,7 @@ The Thread Cutter can cut raw meat and transform it into fillets. It behaves sim
 
 Recipes: 
 * ***Salmon -> Salmon Fillet***  
-Time: **140 ticks / 7 seconds**  
+Time: **100 ticks / 5 seconds**  
 Amount: **2**
 ***
 **Blast Chiller**  
@@ -12,7 +12,7 @@ The Blast Chiller is used to blast chill raw meat fillets in order to make them 
 
 Recipes:   
 * ***Salmon Fillet -> Sashimi Sake***  
-Time: **220 ticks / 11 seconds**   
+Time: **200 ticks / 10 seconds**   
 Amount: **1**
 ***
 
