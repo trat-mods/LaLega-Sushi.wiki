@@ -4,7 +4,7 @@ The Thread Cutter can cut raw meat and transform it into fillets. It behaves sim
 
 Recipes: 
 * ***Salmon -> Salmon Fillet***  
-Time: **100 ticks / 5 seconds**  
+Time: **140 ticks / 7 seconds**  
 Amount: **2**
 ***
 **Blast Chiller**  
@@ -12,7 +12,7 @@ The Blast Chiller is used to blast chill raw meat fillets in order to make them 
 
 Recipes:   
 * ***Salmon Fillet -> Sashimi Sake***  
-Time: **200 ticks / 10 seconds**   
+Time: **220 ticks / 11 seconds**   
 Amount: **1**
 ***
 
@@ -32,34 +32,34 @@ Amount: **1**
 ***
 ## Food
 * Rice  
-*Saturation:* **0.9**   
+*Saturation:* **1**   
 *Hunger:* **2**    
 *Snack:* **no**   
 
 * Sashimi Sake  
-*Saturation:* **0.7**    
+*Saturation:* **0.95**    
 *Hunger:* **2**   
 *Snack:* **yes**   
 *Effect:* **Hunger**  
-*Effect duration:* **600 ticks / 30 seconds**   
-*Effect chance:* **15%**   
+*Effect duration:* **1200 ticks / 30 seconds**   
+*Effect chance:* **17.5%**   
    
 * Salmon Fillet     
-*Saturation:* **0.75**    
+*Saturation:* **0.95**    
 *Hunger:* **2**   
 *Snack:* **no**   
 *Effect:* **Poison**  
-*Effect duration:* **240 ticks / 12 seconds**   
-*Effect chance:* **30%**   
+*Effect duration:* **500 ticks / 25 seconds**   
+*Effect chance:* **22.5%**   
 
 ## Sushi
 * Nigiri Sake   
-*Saturation:* **1.2**    
+*Saturation:* **1.8*    
 *Hunger:* **5**   
 *Snack:* **no**   
 
 * *Hosomaki Sake*   
-*Saturation:* **1**    
+*Saturation:* **1.35**    
 *Hunger:* **4**  
 *Snack:* **yes**
 ***
