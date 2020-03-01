@@ -27,8 +27,13 @@ Time: **380 ticks / 19 seconds**
 Amount: **1** 
 
 * ***Sashimi Sake + Rice + Dried Kelp -> Hosomaki Sake***   
+Time: **380 ticks / 19 seconds**   
+Amount: **1**
+
+* ***Sashimi Sake + Rice + Avocado -> Uramaki Sake***   
 Time: **400 ticks / 20 seconds**   
 Amount: **1**
+
 ***
 ## Food
 * Rice  
@@ -52,16 +57,26 @@ Amount: **1**
 *Effect duration:* **500 ticks / 25 seconds**   
 *Effect chance:* **22.5%**   
 
+* Avocado     
+*Saturation:* **1**     
+*Hunger:* **1**       
+*Snack:* **no**       
+ 
 ## Sushi
 * Nigiri Sake   
 *Saturation:* **1.8**    
 *Hunger:* **5**   
 *Snack:* **no**   
 
-* *Hosomaki Sake*   
+* Hosomaki Sake    
 *Saturation:* **1.35**    
 *Hunger:* **4**  
 *Snack:* **yes**
+
+* Uramaki Sake     
+*Saturation:* **2**    
+*Hunger:* **7**  
+*Snack:* **no**
 ***
 
 *Note: values may change in future releases*
