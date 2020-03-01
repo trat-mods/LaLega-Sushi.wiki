@@ -54,7 +54,7 @@ Amount: **1**
 
 ## Sushi
 * Nigiri Sake   
-*Saturation:* **1.8*    
+*Saturation:* **1.8**    
 *Hunger:* **5**   
 *Snack:* **no**   
 
