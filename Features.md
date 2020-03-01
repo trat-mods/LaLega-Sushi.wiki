@@ -1,7 +1,7 @@
 ## Features
 
 **Rice**    
-Rice can be found in the following biomes with the following raw count and raw probability per chunk. Keep in mind that during generation, attempts of spawning Rice are performed, but **Rice can only be placed on top of Grass Block or Dirt** and directly close to water (1 block), so only few attempts will be satisfied.  
+Rice can be found in the following biomes with the following raw count and raw probability per chunk. Keep in mind that during generation, attempts of spawning Rice are performed, but **Rice can only be placed on top of Grass Block, Dirt or Podzol** and directly close to water (1 block), so only few attempts will be satisfied.  
 
 * Jungle:    
 Count: **4**    
