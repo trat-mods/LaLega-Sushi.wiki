@@ -4,5 +4,3 @@
 * [Launcher Blocks](https://github.com/IdentityError/LaLegaMod/wiki/Launcher-Blocks)
 * [Sushi](https://github.com/IdentityError/LaLegaMod/wiki/Sushi)
 
-### [Recipes](https://github.com/IdentityError/LaLegaMod/wiki/Recipes)
-
