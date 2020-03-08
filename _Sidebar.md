@@ -3,4 +3,4 @@
 ### Categories
 * [Launcher Blocks](https://github.com/IdentityError/LaLegaMod/wiki/Launcher-Blocks)
 * [Sushi](https://github.com/IdentityError/LaLegaMod/wiki/Sushi)
-* [Plants](https://github.com/IdentityError/LaLegaMod/wiki/Features)
+* [Plants](https://github.com/IdentityError/LaLegaMod/wiki/Plants)
