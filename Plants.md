@@ -11,7 +11,7 @@ Biomes generation (probability order):
 * *Dark Forest Hills*   
 
 **Feature**    
-Rice can be farmed by farmer villagers. Farmer villagers are able to pick up only rice seeds but not rice. Rice plant has a comparator output equal to its age.
+Rice can be farmed by farmer villagers. Farmer villagers are able to pick up rice seeds but not rice. Rice plant has a comparator output equal to its age.
 
 ### Avocado      
 Can plant on top: **Dirt, Grass Block, Podzol, Coarse Dirt**   
