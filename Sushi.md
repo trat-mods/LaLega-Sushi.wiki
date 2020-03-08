@@ -1,3 +1,6 @@
+## Sushi Man
+A villager acquires the Sushi Man profession when near the Sushi Crafter.
+
 ## Blocks
 **Thread Cutter**  
 The Thread Cutter can cut raw meat and transform it into fillets. It behaves similar to a dropper, once the raw meat has been cutted, it drops it.
