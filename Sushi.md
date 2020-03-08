@@ -18,7 +18,7 @@ Amount: **1**
 
 **Sushi Crafter**  
 The Sushi Crafter is used to automate the process of crafting the sushi.  
-A **villager entity** has to be in a *2 block radius* area near the Sushi Crafter in order to make it work.  
+A **Sushi Man villager entity** has to be in a *2 block radius* area near the Sushi Crafter in order to make it work.  
 The output can be collected with a hopper on the bottom of the Sushi Crafter. Inputs can be inserted with a hopper from any side except from the front side. Inputs will be automatically sorted in the correct slot based on the type of the item inserted. 
 
 Recipes:   
