@@ -1,54 +1,29 @@
 ### Rice      
-Rice can be found in the following biomes with the following raw count and raw probability per chunk. Keep in mind that during generation, some spawning attempts are performed, however, **Rice can only be placed on top of Grass Block, Dirt or Podzol** and directly close to water (1 block), so only few attempts will be satisfied.  
+Can plant on top: **Dirt, Grass Block, Podzol, Farmland**, must have a water source in one of the perpendicular 4 adjacent blocks.   
+Age: **0 - 7**
 
-* Jungle:    
-Count: **4**    
-Probability: **35%**  
-  
-* Bamboo Jungle Hills:    
-Count: **12**    
-Probability: **40%**     
+Biomes generation (probability order):     
+* *Bamboo Jungle Hills*   
+* *Jungle*   
+* *Bamboo Jungle*   
+* *River*   
+* *Birch Forest Hills*   
+* *Dark Forest Hills*   
 
-* Bamboo Jungle:    
-Count: **4**    
-Probability: **25%**  
-
-* River:    
-Count: **8**    
-Probability: **27.5%**  
-
-* Birch Forest Hills:    
-Count: **5**    
-Probability: **15%**  
-
-* Dark Forest Hills:    
-Count: **5**    
-Probability: **10%**  
-
+**Feature**    
+Rice can be farmed by farmer villagers. Farmer villager are able to pick up only rice seeds but not rice. Rice plant has a comparator output equal to its age.
 
 ### Avocado      
-Avocado can be found in the following biomes with the following raw count and raw probability per chunk. Keep in mind that during generation, some spawning attempts are performed, however, **Avocado can only be placed on top of Grass Block, Dirt or Podzol**, so only few attempts will be satisfied.  
+Can plant on top: **Dirt, Grass Block, Podzol, Coarse Dirt**   
+Age: **0 - 5**
 
-* Jungle:    
-Count: **2**    
-Probability: **60%**  
-  
-* Bamboo Jungle Hills:    
-Count: **8**    
-Probability: **75%**     
+Biomes generation (probability order):     
+* *Bamboo Jungle Hills*   
+* *Bamboo Jungle*   
+* *Jungle*   
+* *River*   
+* *Birch Forest Hills*   
+* *Dark Forest Hills*   
 
-* Bamboo Jungle:    
-Count: **3**    
-Probability: **50%**  
-
-* River:    
-Count: **6**    
-Probability: **25%**  
-
-* Birch Forest Hills:    
-Count: **3**    
-Probability: **25%**  
-
-* Dark Forest Hills:    
-Count: **3**    
-Probability: **18.7%**
+**Feature**    
+Avocado can be harvested by using a shear on it when it has age 4 (2 avocadoes drop) or age 5 (4 avocadoes drop). A dispenser dispensing with a shears on it can be used in order to automate the process of harvesting. The avocadoes has a comparator output equal to its age.
