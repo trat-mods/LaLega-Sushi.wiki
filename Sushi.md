@@ -26,7 +26,7 @@ The output can be collected with a hopper on the bottom of the Sushi Crafter. In
 
 Recipes:   
 * ***Sashimi Sake + Rice -> Nigiri Sake***   
-Time: **360 ticks / 17.5 seconds**   
+Time: **350 ticks / 17.5 seconds**   
 Amount: **1** 
 
 * ***Sashimi Sake + Rice + Dried Kelp -> Hosomaki Sake***   
