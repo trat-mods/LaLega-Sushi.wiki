@@ -66,6 +66,8 @@ Amount: **1**
 *Snack:* **no**       
  
 ## Sushi
+Remember that the sushi is **All You Can Eat**: it is possible to eat every sushi even when the saturation bar is full, making the health recover faster.
+
 * Nigiri Sake   
 *Saturation:* **1.85**    
 *Hunger:* **5**   
