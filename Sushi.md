@@ -7,15 +7,15 @@ The Thread Cutter can cut raw meat and transform it into fillets. It behaves sim
 
 Recipes: 
 * ***Salmon -> Salmon Fillet***  
-Time: **140 ticks / 7 seconds**  
-Amount: **2**
+Time: **120 ticks / 6 seconds**  
+Amount: **3**
 ***
 **Blast Chiller**  
 The Blast Chiller is used to blast chill raw meat fillets in order to make them edible preventing the risk of poisoning   
 
 Recipes:   
 * ***Salmon Fillet -> Sashimi Sake***  
-Time: **220 ticks / 11 seconds**   
+Time: **200 ticks / 10 seconds**   
 Amount: **1**
 ***
 
@@ -26,15 +26,15 @@ The output can be collected with a hopper on the bottom of the Sushi Crafter. In
 
 Recipes:   
 * ***Sashimi Sake + Rice -> Nigiri Sake***   
-Time: **340 ticks / 17 seconds**   
+Time: **360 ticks / 17.5 seconds**   
 Amount: **1** 
 
 * ***Sashimi Sake + Rice + Dried Kelp -> Hosomaki Sake***   
-Time: **380 ticks / 19 seconds**   
+Time: **390 ticks / 19.5 seconds**   
 Amount: **1**
 
 * ***Sashimi Sake + Rice + Avocado -> Uramaki Sake***   
-Time: **400 ticks / 20 seconds**   
+Time: **420 ticks / 21 seconds**   
 Amount: **1**
 
 ***
@@ -67,17 +67,17 @@ Amount: **1**
  
 ## Sushi
 * Nigiri Sake   
-*Saturation:* **1.8**    
+*Saturation:* **1.85**    
 *Hunger:* **5**   
 *Snack:* **no**   
 
 * Hosomaki Sake    
-*Saturation:* **1.35**    
+*Saturation:* **1.65**    
 *Hunger:* **4**  
 *Snack:* **yes**
 
 * Uramaki Sake     
-*Saturation:* **2**    
+*Saturation:* **2.25**    
 *Hunger:* **7**  
 *Snack:* **no**
 ***
