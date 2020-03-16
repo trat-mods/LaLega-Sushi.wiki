@@ -22,19 +22,23 @@ Amount: **1**
 **Sushi Crafter**  
 The Sushi Crafter is used to automate the process of crafting the sushi.  
 A **Sushi Man villager entity** has to be in a *2 block radius* area near the Sushi Crafter in order to make it work.  
-The output can be collected with a hopper on the bottom of the Sushi Crafter. Inputs can be inserted with a hopper from any side except from the front side. Inputs will be automatically sorted in the correct slot based on the type of the item inserted. 
+The output can be collected with a hopper on the bottom of the Sushi Crafter. Inputs can be inserted with a hopper from any side. Inputs will be automatically sorted in the correct slot based on the type of the item inserted. 
 
 Recipes:   
 * ***Sashimi Sake + Rice -> Nigiri Sake***   
-Time: **350 ticks / 17.5 seconds**   
+Time: **335 ticks / 16.75 seconds**   
 Amount: **1** 
 
 * ***Sashimi Sake + Rice + Dried Kelp -> Hosomaki Sake***   
-Time: **390 ticks / 19.5 seconds**   
+Time: **395 ticks / 19.75 seconds**   
 Amount: **1**
 
 * ***Sashimi Sake + Rice + Avocado -> Uramaki Sake***   
-Time: **420 ticks / 21 seconds**   
+Time: **405 ticks / 20.25 seconds**   
+Amount: **1**
+
+* ***Sashimi Sake + Rice + Avocado + Dried Kelp -> Futomaki Sake***   
+Time: **605 ticks / 30.25 seconds**   
 Amount: **1**
 
 ***
@@ -72,16 +76,25 @@ Remember that the sushi is **All You Can Eat**: it is possible to eat every sush
 *Saturation:* **1.85**    
 *Hunger:* **5**   
 *Snack:* **no**   
+*Can be manually crafted:* **yes**
 
 * Hosomaki Sake    
 *Saturation:* **1.65**    
 *Hunger:* **4**  
-*Snack:* **yes**
+*Snack:* **yes**   
+*Can be manually crafted:* **no**
 
 * Uramaki Sake     
 *Saturation:* **2.25**    
 *Hunger:* **7**  
-*Snack:* **no**
-***
+*Snack:* **no**   
+*Can be manually crafted:* **yes**
+
+* Futomaki Sake     
+*Saturation:* **2.85**    
+*Hunger:* **8**  
+*Snack:* **no**  
+*Can be manually crafted:* **no**
+*** 
 
 *Note: values may change in future releases*
