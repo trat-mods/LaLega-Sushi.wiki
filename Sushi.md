@@ -1,5 +1,5 @@
 ## Sushi Man
-A villager acquires the Sushi Man profession when near the Sushi Crafter.
+A villager acquires the ***Sushi Man*** profession when near the Sushi Crafter.
 
 ## Blocks
 **Thread Cutter**    
