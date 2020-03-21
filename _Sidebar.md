@@ -1,7 +1,7 @@
 ![homeIcon](https://user-images.githubusercontent.com/31132987/77019515-0d1e2b00-6981-11ea-9516-b2101b400bc5.png) [Home](https://github.com/IdentityError/LaLega-Sushi/wiki/Home)
 
 ### Categories
-![blockIcon](https://user-images.githubusercontent.com/31132987/77238867-9d07e300-6bd4-11ea-801a-539ab90c1a69.png)  [Blocks](https://github.com/IdentityError/LaLega-Sushi/wiki/Sushi)     
+![blockIcon](https://user-images.githubusercontent.com/31132987/77238867-9d07e300-6bd4-11ea-801a-539ab90c1a69.png)  [Blocks](https://github.com/IdentityError/LaLega-Sushi/wiki/Blocks)     
 
 **Japanese Food**
 
