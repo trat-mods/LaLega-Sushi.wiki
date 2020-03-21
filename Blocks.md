@@ -43,23 +43,23 @@ Recipes:
 * ***Sashimi Sake + Rice -> Nigiri Sake***    
 Time: **330 ticks / 16.5 seconds**  
 ***+ Wasabi -> Nigiri Sake Wasabi***  
-Time: **370 ticks / 18.5 seconds**    
+Time: **370 ticks / 18.5 seconds**     
 Amount: **1**  
 
 * ***Sashimi Sake + Rice + Dried Kelp -> Hosomaki Sake***   
 Time: **380 ticks / 19 seconds**   
 ***+ Wasabi -> Hosomaki Sake Wasabi***   
-Time: **420 ticks / 21 seconds**  
+Time: **420 ticks / 21 seconds**    
 Amount: **1**
 
 * ***Sashimi Sake + Rice + Avocado -> Uramaki Sake***   
 Time: **410 ticks / 20.5 seconds**   
 ***+ Wasabi -> Uramaki Sake Wasabi***   
-Time: **450 ticks / 22.5 seconds** 
+Time: **450 ticks / 22.5 seconds**   
 Amount: **1**
 
 * ***Sashimi Sake + Rice + Avocado + Dried Kelp -> Futomaki Sake***   
 Time: **605 ticks / 30.25 seconds**   
 ***+ Wasabi -> Futomaki Sake Wasabi***   
-Time: **645 ticks / 32.25 seconds**   
+Time: **645 ticks / 32.25 seconds**     
 Amount: **1**
