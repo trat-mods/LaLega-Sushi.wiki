@@ -1,13 +1,20 @@
 ## Sushi Man
 A villager acquires the ***Sushi Man*** profession when near the Sushi Crafter.
 ***
-## Food
-
 ## Sushi
 Remember that the sushi is **All You Can Eat**: it is possible to eat sushi even when the saturation bar is full, making the health recover faster.
 
+**Wasabi Sushi**: adding wasabi to the sushi applies the folowing modifiers:   
+
+*Effect: **Speed***  
+*Duration: **280 ticks / 14 seconds***  
+*Effect Chance: **38.5%***   
+*Saturation: **+0.40***  
+
+   ---
+
 * Nigiri Sake   
-*Saturation:* **1.85**    
+*Saturation:* **2**    
 *Hunger:* **5**   
 *Snack:* **no**   
 *Can be manually crafted:* **yes**          
@@ -17,14 +24,14 @@ Remember that the sushi is **All You Can Eat**: it is possible to eat sushi even
 
 ---
 * Hosomaki Sake    
-*Saturation:* **1.65**    
+*Saturation:* **1.95**    
 *Hunger:* **4**  
 *Snack:* **yes**   
 *Can be manually crafted:* **no**
 ---
 * Uramaki Sake     
-*Saturation:* **2.25**    
-*Hunger:* **7**  
+*Saturation:* **2.5**    
+*Hunger:* **6**  
 *Snack:* **no**   
 *Can be manually crafted:* **yes**   
 *Crafting table recipe:*   
@@ -34,7 +41,7 @@ Remember that the sushi is **All You Can Eat**: it is possible to eat sushi even
 ---
 
 * Futomaki Sake     
-*Saturation:* **2.85**    
+*Saturation:* **3.15**    
 *Hunger:* **8**  
 *Snack:* **no**  
 *Can be manually crafted:* **no**
