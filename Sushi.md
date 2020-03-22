@@ -4,7 +4,8 @@ A villager acquires the ***Sushi Man*** profession when near the Sushi Crafter.
 ## Sushi
 Remember that the sushi is **All You Can Eat**: it is possible to eat sushi even when the saturation bar is full, making the health recover faster.
 
-**Wasabi Sushi**: adding wasabi to the sushi applies the folowing modifiers:   
+**Wasabi Sushi**   
+Wasabi can be added to the Sushi by adding it to the Sushi Crafter or applying it on the Sushi on the Crafting Table, note that the first option allows the process to be automated. Adding wasabi to the sushi applies the following modifiers:   
 
 *Effect: **Speed***  
 *Duration: **280 ticks / 14 seconds***  
