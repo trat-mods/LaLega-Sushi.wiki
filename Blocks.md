@@ -63,3 +63,7 @@ Time: **605 ticks / 30.25 seconds**
 ***+ Wasabi -> Futomaki Sake Wasabi***   
 Time: **645 ticks / 32.25 seconds**     
 Amount: **1**
+ 
+---
+* ***Stick + Cooked Squid -> Squid Skewer***   
+Time: **220 ticks / 11 seconds**  
