@@ -9,7 +9,7 @@
 
 ![sushiIcon](https://user-images.githubusercontent.com/31132987/77018506-0510bc00-697e-11ea-8912-57dd1bd0bf3d.png)   [Sushi](https://github.com/IdentityError/LaLega-Sushi/wiki/Sushi)   
 
-[Other](https://github.com/IdentityError/LaLega-Sushi/wiki/OtherFood)
+[Other](https://github.com/IdentityError/LaLega-Sushi/wiki/Other-Food)
 
 ---
 
