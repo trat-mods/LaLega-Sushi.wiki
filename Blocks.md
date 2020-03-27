@@ -13,7 +13,7 @@ Recipes:
 Time: **120 ticks / 6 seconds**  
 Amount: **3**   
 
-* ***Wasabi Root-> Wasabi***  
+* ***Wasabi Root -> Wasabi***  
 Time: **100 ticks / 5 seconds**  
 Amount: **2**
 ***
