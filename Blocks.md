@@ -6,7 +6,7 @@
 ![threadcutter](https://user-images.githubusercontent.com/31132987/77011777-e524cc80-696c-11ea-88e1-59c68dc95b05.png)   
 
 
-The Thread Cutter can cut ingredients. It behaves similar to a dropper, once the ingredient has been cutted, it drops it.
+The Thread Cutter can cut ingredients. It behaves similar to a dropper, once the ingredient has been cut, it drops it.
 
 Recipes: 
 * ***Salmon -> Salmon Fillet***  
