@@ -41,7 +41,7 @@ Time: **665 ticks / 33.25 seconds**
 Amount: **1**
 ---
 * ***Stick + Cooked Squid -> Squid Skewer***   
-Time: **215 ticks / 10.75 seconds** 
+Time: **215 ticks / 10.75 seconds**   
 Amount: **1**
 ---
 * ***Pufferfish -> Pufferfish fillet***   
