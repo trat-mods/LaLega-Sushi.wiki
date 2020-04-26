@@ -1,5 +1,7 @@
 Can plant on top: **Dirt, Grass Block, Podzol, Farmland**   
-Condition: **must have a water source in one of the perpendicular 4 adjacent blocks.**   
+Condition: **must have a water source in one of the perpendicular 4 adjacent blocks**   
+
+Seeds: **seeds can be obtained by harvesting a rice plant at any age**
 
 Age: **0 - 7**
 
