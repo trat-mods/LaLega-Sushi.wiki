@@ -13,7 +13,8 @@ The fryer will process batches of 3 items at the same time if equal to each othe
 In order to make the fryer work, it needs to be filled with oil. Oil quality decreases as items get fried, when the quality reaches zero the fryer won't fry any item. It is possible to fry up to **128** items with one oil charge. Right click the fryer with an oil bottle in order to fill or renew the oil, this process can be automated with a dispenser dispensing the oil bottle on the fryer.    
 The fryer has a comparator output based on its oil usage:    
 - **0** => oil is new   
-- **5** => oil is completely used.    
+- **5** => oil is completely used   
+- **6** => there is no oil   
 
 It is also possible to completely remove the oil by right clicking with a water bucket on the fryer.
 
