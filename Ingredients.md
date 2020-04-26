@@ -72,7 +72,7 @@
 
 ---
 
-### Minched Pork  
+### Minced Pork  
 *Obtaining:* **thread cutting Raw Porkchop**   
 *Always Edible:* **no**   
 *Snack:* **no**   
