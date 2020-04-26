@@ -98,8 +98,7 @@
 *Always Edible:* **yes**   
 *Snack:* **yes**   
 *Saturation:* **1.15**    
-*Hunger:* **3**   
-
+*Hunger:* **3**     
 
 <pre>
 
@@ -107,6 +106,11 @@
 </pre>
 
 ## Not Edible
+
+### Raw Gyoza   
+*Obtaining:* **sushi crafting**   
+
+---
 
 ### Sunflower Oil Bottle  
 *Obtaining:* **pressing the sunflower flour with a glass bottle**    
