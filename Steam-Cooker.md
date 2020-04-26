@@ -3,7 +3,8 @@
 
 ---
 ### Functionality
-The Steam Cooker is used to cook, using water steam, certain type of food. Because of its usually long cooking time, the cooker will process batches of **5** items at the same time if equal to each other.  
+The Steam Cooker is used to cook, using water steam, certain type of food.    
+Because of its usually long cooking time, the cooker will process batches of **5** items at the same time if equal to each other.  
 
 **Water**   
 The Steam Cooker needs to be filled with water periodically in order to make it work.   
