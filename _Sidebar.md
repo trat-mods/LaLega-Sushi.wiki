@@ -25,8 +25,8 @@
 ![plantsIcon](https://user-images.githubusercontent.com/31132987/77018507-05a95280-697e-11ea-9685-8029a8eba7f3.png)
 **Features**
 * **Plants**  
-   * [Rice](https://github.com/tratteo/LaLega-Sushi/wiki/Rice)    
-   * [Avocado](https://github.com/tratteo/LaLega-Sushi/wiki/Avocado)    
+   * [Avocado](https://github.com/tratteo/LaLega-Sushi/wiki/Avocado) 
+   * [Rice](https://github.com/tratteo/LaLega-Sushi/wiki/Rice)       
    * [Wasabi](https://github.com/tratteo/LaLega-Sushi/wiki/Wasabi)    
 * [Sushi Man](https://github.com/tratteo/LaLega-Sushi/wiki/Sushi-Man-Profession)  
 
