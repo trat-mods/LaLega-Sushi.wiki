@@ -1,51 +1,82 @@
-## Sushi Man
-A villager acquires the ***Sushi Man*** profession when near the Sushi Crafter.
-***
-## Sushi
-Remember that the sushi is **All You Can Eat**: it is possible to eat sushi even when the saturation bar is full, making the health recover faster.
+Remember that all the Sushi is All You Can Eat, it means that even when the saturation bar is full, it is possible to eat sushi in order to recover health faster.  
+ 
+**Wasabi**   
+Wasabi can be added to all the sushi adding **+0.5** at the saturation and giving the following effect:  
+  
+*Speed*  
+*Chance:* **38.5%**  
+*Duration:* **300 ticks / 15 seconds**   
+   
+It is possible to add Wasabi in two ways:  
+1. On the Crafting Table => Sushi + Wasabi   
+2. Putting the Wasabi as an ingredient on the Sushi Crafter   
 
-**Wasabi Sushi**   
-Wasabi can be added to the Sushi by adding it to the Sushi Crafter or applying it on the Sushi on the Crafting Table, note that the first option allows the process to be automated. Adding wasabi to the sushi applies the following modifiers:   
+Note that the second method allows the process to be automated, but remember that sushi with Wasabi cannot be fried.
 
-*Effect: **Speed***  
-*Duration: **280 ticks / 14 seconds***  
-*Effect Chance: **38.5%***   
-*Saturation: **+0.40***  
+---
 
-   ---
 
-* Nigiri Sake   
-*Saturation:* **2**    
+### Nigiri Sake   
+*Saturation:* **2.1**    
 *Hunger:* **5**   
 *Snack:* **no**   
 *Can be manually crafted:* **yes**          
 *Crafting table recipe:*   
-  
-   ![nigirisake](https://user-images.githubusercontent.com/31132987/77012138-ac392780-696d-11ea-9009-fe0a8092de10.png)  
+
+![nigirisake](https://user-images.githubusercontent.com/31132987/80310667-3a5dc480-87dc-11ea-9871-39dcc2dc3126.png)
+
+**With Wasabi**  
+*Saturation:* **2.6**    
+*Hunger:* **5**  
 
 ---
-* Hosomaki Sake    
-*Saturation:* **1.95**    
-*Hunger:* **4**  
+
+### Hosomaki Sake   
+*Saturation:* **2**    
+*Hunger:* **3**   
 *Snack:* **yes**   
-*Can be manually crafted:* **no**
----
-* Uramaki Sake     
-*Saturation:* **2.5**    
-*Hunger:* **6**  
-*Snack:* **no**   
-*Can be manually crafted:* **yes**   
+*Can be manually crafted:* **yes**          
 *Crafting table recipe:*   
-  
-   ![uramakisake](https://user-images.githubusercontent.com/31132987/77012140-acd1be00-696d-11ea-8511-25c5c081e8a9.png)  
+
+![hosomaki_sake](https://user-images.githubusercontent.com/31132987/80310666-39c52e00-87dc-11ea-80cc-495ea40e43d8.png)
+
+
+**With Wasabi**  
+*Saturation:* **2.5**    
+*Hunger:* **3**  
+
+**Fried**  
+*Saturation:* **3**    
+*Hunger:* **4** 
 
 ---
 
-* Futomaki Sake     
-*Saturation:* **3.15**    
-*Hunger:* **8**  
-*Snack:* **no**  
+### Uramaki Sake   
+*Saturation:* **2.75**    
+*Hunger:* **6**   
+*Snack:* **no**   
 *Can be manually crafted:* **no**
-*** 
 
-*Note: values may change in future releases*
+**With Wasabi**  
+*Saturation:* **3.25**    
+*Hunger:* **6**  
+
+**Fried**  
+*Saturation:* **4.125**    
+*Hunger:* **7**
+
+---
+
+### Futomaki Sake   
+*Saturation:* **3.45**    
+*Hunger:* **7**   
+*Snack:* **no**   
+*Can be manually crafted:* **no**
+
+**With Wasabi**  
+*Saturation:* **3.95**    
+*Hunger:* **7**  
+
+**Fried**  
+*Saturation:* **5.175**    
+*Hunger:* **8**
