@@ -41,7 +41,7 @@ Time: **665 ticks / 33.25 seconds**
 Amount: **1**
 ---
 * ***Stick + Cooked Squid -> Squid Skewer***   
-Time: **220 ticks / 11 seconds**  
+Time: **215 ticks / 10.75 seconds** 
 Amount: **1**
 ---
 * ***Pufferfish -> Pufferfish fillet***   
@@ -50,5 +50,5 @@ Amount: **3**
 Condition: **Level 3 or greater Sushi Man**
 ---
 * ***Minched Pork + Wheat Flour -> Raw Gyoza***   
-Time: **215 ticks / 10.75 seconds**  
+Time: **565 ticks / 28.25 seconds**  
 Amount: **1**   
