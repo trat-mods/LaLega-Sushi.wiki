@@ -8,7 +8,7 @@ The fryer is used to fry certain foods in order to increase their saturation and
 * Hunger: **+1**  
 
 **Oil**   
-In order to make the fryer work, it needs to be filled with oil. Oil quality decreases as items get fried, when the quality reaches zero the fryer won't fry any item. It is possible to fry up to 128 items with one oil charge. Right click the fryer with an oil bottle in order to fill or renew the oil, this process can be automated with a dispenser dispensing the oil bottle on the fryer.    
+In order to make the fryer work, it needs to be filled with oil. Oil quality decreases as items get fried, when the quality reaches zero the fryer won't fry any item. It is possible to fry up to **128** items with one oil charge. Right click the fryer with an oil bottle in order to fill or renew the oil, this process can be automated with a dispenser dispensing the oil bottle on the fryer.    
 The fryer has a comparator output based on its oil usage: **0** when the oil is new and **5** when the oil is completely used.    
 It is also possible to completely remove the oil right clicking a water bucket on the fryer.
 
