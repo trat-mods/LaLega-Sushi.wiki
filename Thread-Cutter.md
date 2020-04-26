@@ -1,9 +1,11 @@
 ### Obtaining
 ![thread_cutter](https://user-images.githubusercontent.com/31132987/80294005-40648e80-8765-11ea-99b0-783749c8f591.png)
-
+ 
+---
 ### Functionality
 The Thread Cutter is used to cut and grind food and ingredients. Its behavior is similar to droppers: once the item has been processed it drops the output from the front.
 
+---
 ### Recipes
 
 * ***Salmon -> Salmon Fillet***  
