@@ -50,5 +50,5 @@ Amount: **3**
 Condition: **Level 3 or greater Sushi Man**
 ---
 * ***Minched Pork + Wheat Flour -> Raw Gyoza***   
-Time: **565 ticks / 28.25 seconds**  
+Time: **425 ticks / 21.25 seconds**  
 Amount: **1**   
