@@ -14,9 +14,11 @@
 ---
 ![sushiIcon](https://user-images.githubusercontent.com/31132987/77018506-0510bc00-697e-11ea-8912-57dd1bd0bf3d.png)
 **Food**
+* [Ingredients](https://github.com/tratteo/LaLega-Sushi/wiki/Ingredients)     
 * [Sushi](https://github.com/tratteo/LaLega-Sushi/wiki/Sushi)     
 * [Other](https://github.com/tratteo/LaLega-Sushi/wiki/Other)     
-* [Ingredients](https://github.com/tratteo/LaLega-Sushi/wiki/Ingredients)     
+* [Super Food](https://github.com/tratteo/LaLega-Sushi/wiki/Super-Food)     
+
 
 ---
 
