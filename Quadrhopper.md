@@ -5,7 +5,7 @@
 The Quadrhopper is used to basically transfer multiple items with one hopper.  
 They have **4** dedicated slots and a transfer cooldown of **6** ticks.    
 The transfering of the items happens with a **Round Robin** scheduling: in cycle, every non-empty slot will transfer the item.  
-Quadrhoppers can be deactivated with a redston signal.
+Quadrhoppers can be deactivated with a redstone signal.
 
 **Understanding the functionality with an *example***:    
 
