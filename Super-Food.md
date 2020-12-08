@@ -9,7 +9,7 @@
 **Effects**
 * *Night Vision*  
    * *Chance:* **75%**   
-   * *Duration:* **1000 ticks / 60 seconds**    
+   * *Duration:* **1200 ticks / 60 seconds**    
 * *Luck*  
    * *Chance:* **22.75%**   
    * *Duration:* **1600 ticks / 80 seconds**  
@@ -28,7 +28,7 @@
 **Effects**
 * *Speed*  
    * *Chance:* **32.5%**   
-   * *Duration:* **700 ticks / 60 seconds**    
+   * *Duration:* **1200 ticks / 60 seconds**    
 * *Regeneration*  
    * *Chance:* **78.5%**   
    * *Duration:* **400 ticks / 20 seconds**  
