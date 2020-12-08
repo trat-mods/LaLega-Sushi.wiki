@@ -8,7 +8,7 @@ The Blast Chiller is used to blast chill raw food in order to prevent the risk o
 ---
 ### Recipes
 * ***Salmon Fillet -> Sashimi Sake***  
-Time: **185 ticks / 9.25 seconds**   
+Time: **180 ticks / 9 seconds**   
 Amount: **1**
 
 * ***Pufferfish Fillet -> Sashimi Fugu***  
