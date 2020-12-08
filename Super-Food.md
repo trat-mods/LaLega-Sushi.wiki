@@ -21,7 +21,7 @@
 ![torafugu_karaage_bowl](https://user-images.githubusercontent.com/31132987/80310426-02a24d00-87db-11ea-8fca-bc6bcedc2f7b.png)      
 *Always Edible:* **yes**   
 *Snack:* **no**  
-*Saturation:* **18**   
+*Saturation:* **15**   
 *Hunger:* **12**    
 *Max Stackable:* **2**   
  
