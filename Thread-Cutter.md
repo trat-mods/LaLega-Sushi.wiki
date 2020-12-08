@@ -9,8 +9,8 @@ The Thread Cutter is used to cut and grind food and ingredients. Its behavior is
 ### Recipes
 
 * ***Salmon -> Salmon Fillet***  
-Time: **150 ticks / 7.5 seconds**  
-Amount: **4**   
+Time: **180 ticks / 9 seconds**  
+Amount: **3**   
 
 * ***Wasabi Root -> Wasabi***  
 Time: **100 ticks / 5 seconds**  
