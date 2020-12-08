@@ -45,7 +45,7 @@ Time: **215 ticks / 10.75 seconds**
 Amount: **1**
 ---
 * ***Pufferfish -> Pufferfish fillet***   
-Time: **175 ticks / 8.75 seconds**  
+Time: **190 ticks / 9.5 seconds**  
 Amount: **3**   
 Condition: **Level 3 or greater Sushi Man**
 ---
