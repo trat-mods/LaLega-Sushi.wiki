@@ -28,7 +28,7 @@
 **Effects**
 * *Speed*  
    * *Chance:* **32.5%**   
-   * *Duration:* **700 ticks / 35 seconds**    
+   * *Duration:* **700 ticks / 60 seconds**    
 * *Regeneration*  
    * *Chance:* **78.5%**   
    * *Duration:* **400 ticks / 20 seconds**  
