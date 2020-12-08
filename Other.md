@@ -1,24 +1,27 @@
 ### Gyoza   
 *Obtaining:* **steam cooking Raw Gyoza**   
 *Always Edible:* **no**   
-*Snack:* **yes**  
-*Saturation:* **3.85**   
+*Snack:* **no**  
+*Saturation:* **3.9**   
 *Hunger:* **6**     
 *Effect:* **Regeneration**  
-*Effect chance:* **24.5%**   
+*Effect chance:* **30%**   
 *Effect duration:* **160 ticks / 8 seconds**    
 
 ---
 
-### Squid Skewer  
-*Obtaining:* **sushi crafting**   
+### Squid Skewer     
 *Always Edible:* **yes**   
 *Snack:* **yes**  
-*Saturation:* **1.95**   
+*Saturation:* **2**   
 *Hunger:* **4**     
 *Effect:* **Luck**  
-*Effect chance:* **11.5%**   
+*Effect chance:* **30%**   
 *Effect duration:* **900 ticks / 45 seconds**    
+*Can be manually crafted:* **yes**  
+*Crafting table recipe:*   
+
+![SquidSkewer](https://user-images.githubusercontent.com/31132987/101535973-aa027780-3999-11eb-9096-8af808e0abdc.png)   
 
 ---
 
